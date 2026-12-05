@@ -122,6 +122,38 @@
     "time": null
    },
    {
+    "nickname": "Mossy Mouse 38",
+    "wave": 20,
+    "tag": "ef5e667420374191b41d7f09",
+    "at": "2026-12-05T10:16:31.417Z",
+    "seed": 1787510501,
+    "density": 48,
+    "version": "0.279.0 f734277f demo acts",
+    "maxDew": 787,
+    "boons": {
+     "solar_focus": 3,
+     "sticky_spores": 1,
+     "deep_roots": 2,
+     "puffball": 1,
+     "kindred_wisps": 3,
+     "quick_sap": 2,
+     "dew_collector": 2,
+     "solar_flare": 3,
+     "spore_cloud": 1,
+     "prism": 1
+    },
+    "towers": {
+     "thorn": 20,
+     "puff": 16,
+     "sun": 19,
+     "wisp": 10
+    },
+    "diedTo": null,
+    "mobile": false,
+    "kills": 1043,
+    "time": 1338
+   },
+   {
     "nickname": "Golden Acorn 31",
     "wave": 19,
     "tag": "5cd777ab523073ea7b6ca2d6",
@@ -153,39 +185,6 @@
     "mobile": false,
     "kills": 743,
     "time": null
-   },
-   {
-    "nickname": "Mossy Mouse 38",
-    "wave": 19,
-    "tag": "ef5e667420374191b41d7f09",
-    "at": "2026-11-27T00:25:36.105Z",
-    "seed": 3357849121,
-    "density": 48,
-    "version": "0.257.0 1a624199 demo acts",
-    "maxDew": 645,
-    "boons": {
-     "dew_collector": 3,
-     "overgrowth": 3,
-     "solar_focus": 2,
-     "kindred_wisps": 3,
-     "solar_flare": 1,
-     "seed_bank": 2,
-     "crit_bloom": 1,
-     "verdant_pulse": 1,
-     "bloom": 1,
-     "sharp_thorns": 1
-    },
-    "towers": {
-     "thorn": 14,
-     "puff": 13,
-     "sun": 30,
-     "wisp": 23,
-     "toad": 2
-    },
-    "diedTo": "crow",
-    "mobile": false,
-    "kills": 562,
-    "time": 1294
    },
    {
     "nickname": "Clover Acorn 79",
