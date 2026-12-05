@@ -86,6 +86,42 @@
     "time": 1893
    },
    {
+    "nickname": "Mossy Mouse 38",
+    "wave": 24,
+    "tag": "ef5e667420374191b41d7f09",
+    "at": "2026-12-05T11:09:32.137Z",
+    "seed": 1787510501,
+    "density": 48,
+    "version": "0.279.0 f734277f demo acts",
+    "maxDew": 787,
+    "boons": {
+     "solar_focus": 3,
+     "sticky_spores": 1,
+     "deep_roots": 2,
+     "puffball": 1,
+     "kindred_wisps": 3,
+     "quick_sap": 2,
+     "dew_collector": 2,
+     "solar_flare": 3,
+     "spore_cloud": 2,
+     "prism": 1,
+     "summer": 1,
+     "sporestorm": 1,
+     "ember_seeds": 1
+    },
+    "towers": {
+     "thorn": 27,
+     "puff": 21,
+     "sun": 37,
+     "wisp": 15,
+     "lily": 1
+    },
+    "diedTo": "golem",
+    "mobile": false,
+    "kills": 1225,
+    "time": 4493
+   },
+   {
     "nickname": "Rainy Otter 45",
     "wave": 20,
     "tag": "3cc32323d8f38a38fb82a9ab",
@@ -120,38 +156,6 @@
     "mobile": null,
     "kills": null,
     "time": null
-   },
-   {
-    "nickname": "Mossy Mouse 38",
-    "wave": 20,
-    "tag": "ef5e667420374191b41d7f09",
-    "at": "2026-12-05T10:16:31.417Z",
-    "seed": 1787510501,
-    "density": 48,
-    "version": "0.279.0 f734277f demo acts",
-    "maxDew": 787,
-    "boons": {
-     "solar_focus": 3,
-     "sticky_spores": 1,
-     "deep_roots": 2,
-     "puffball": 1,
-     "kindred_wisps": 3,
-     "quick_sap": 2,
-     "dew_collector": 2,
-     "solar_flare": 3,
-     "spore_cloud": 1,
-     "prism": 1
-    },
-    "towers": {
-     "thorn": 20,
-     "puff": 16,
-     "sun": 19,
-     "wisp": 10
-    },
-    "diedTo": null,
-    "mobile": false,
-    "kills": 1043,
-    "time": 1338
    },
    {
     "nickname": "Golden Acorn 31",
