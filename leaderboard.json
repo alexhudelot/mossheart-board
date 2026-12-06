@@ -1,328 +1,50 @@
 {
  "v": 1,
+ "week": "2026-12-05",
+ "last": {
+  "week": null,
+  "gardens": {
+   "momiji": {
+    "wave": 33,
+    "names": [
+     "alexh",
+     "Schlumpfe"
+    ]
+   }
+  }
+ },
  "gardens": {
   "momiji": [
    {
     "nickname": "alexh",
-    "wave": 33,
-    "tag": "46fa031354ecbf2c36a7bc09",
-    "at": "2026-11-23T23:54:07.268Z",
-    "seed": 556733962,
-    "density": 64,
-    "version": "0.253.0 f980b1bb demo acts",
-    "maxDew": 800,
-    "boons": {
-     "golden_dew": 1,
-     "solar_focus": 3,
-     "dew_collector": 1,
-     "verdant_pulse": 3,
-     "sticky_spores": 1,
-     "crit_bloom": 1,
-     "ripe_spores": 1,
-     "solar_flare": 3,
-     "moonshadow": 1,
-     "firefly_lanterns": 2,
-     "quick_sap": 3,
-     "heartwood": 1,
-     "summer": 1,
-     "rot_bloom": 1,
-     "spring_rain": 2,
-     "prism": 2,
-     "harvest_moon": 1,
-     "rainbow": 1,
-     "starswarm": 1
-    },
-    "towers": {
-     "puff": 9,
-     "sun": 31,
-     "briar": 12,
-     "toad": 6,
-     "moon": 6
-    },
-    "diedTo": "crow",
-    "mobile": true,
-    "kills": 2407,
-    "time": 2222
-   },
-   {
-    "nickname": "Schlumpfe",
-    "wave": 33,
-    "tag": "ddecc2cb87ecc8fc60ca375c",
-    "at": "2026-11-24T18:03:54.901Z",
-    "seed": 474464023,
-    "density": 32,
-    "version": "0.255.0 a6aad5c2 demo acts",
-    "maxDew": 800,
-    "boons": {
-     "spring_rain": 3,
-     "moonshadow": 2,
-     "spore_cloud": 3,
-     "wild_growth": 3,
-     "solar_focus": 2,
-     "deep_roots": 3,
-     "heartwood": 3,
-     "crit_bloom": 3,
-     "grove": 1,
-     "solar_flare": 1,
-     "evergreen": 1,
-     "sticky_spores": 1,
-     "puffball": 2,
-     "sporestorm": 1,
-     "overgrowth": 1,
-     "sharp_thorns": 1,
-     "quick_sap": 1,
-     "heart_of_oak": 1
-    },
-    "towers": {
-     "thorn": 2,
-     "puff": 13,
-     "sun": 34,
-     "wisp": 20,
-     "moon": 8
-    },
-    "diedTo": "midge",
-    "mobile": false,
-    "kills": 1855,
-    "time": 1893
-   },
-   {
-    "nickname": "Mossy Mouse 38",
-    "wave": 24,
-    "tag": "ef5e667420374191b41d7f09",
-    "at": "2026-12-05T11:09:32.137Z",
-    "seed": 1787510501,
-    "density": 48,
-    "version": "0.279.0 f734277f demo acts",
-    "maxDew": 787,
-    "boons": {
-     "solar_focus": 3,
-     "sticky_spores": 1,
-     "deep_roots": 2,
-     "puffball": 1,
-     "kindred_wisps": 3,
-     "quick_sap": 2,
-     "dew_collector": 2,
-     "solar_flare": 3,
-     "spore_cloud": 2,
-     "prism": 1,
-     "summer": 1,
-     "sporestorm": 1,
-     "ember_seeds": 1
-    },
-    "towers": {
-     "thorn": 27,
-     "puff": 21,
-     "sun": 37,
-     "wisp": 15,
-     "lily": 1
-    },
-    "diedTo": "golem",
-    "mobile": false,
-    "kills": 1225,
-    "time": 4493
-   },
-   {
-    "nickname": "Rainy Otter 45",
-    "wave": 20,
-    "tag": "3cc32323d8f38a38fb82a9ab",
-    "at": "2026-11-16T08:35:51.134Z",
-    "seed": 3527253763,
-    "density": 48,
-    "version": "0.198.0 fa23ce03 demo acts",
-    "maxDew": 760,
-    "boons": {
-     "ripe_spores": 1,
-     "haunting": 3,
-     "solar_focus": 2,
-     "sticky_spores": 1,
-     "spore_cloud": 3,
-     "sporestorm": 1,
-     "puffball": 1,
-     "rot_bloom": 1,
-     "lingering": 1,
-     "quick_sap": 1,
-     "spring_rain": 2,
-     "kindred_wisps": 1,
-     "spirit_lantern": 1
-    },
-    "towers": {
-     "puff": 7,
-     "sun": 16,
-     "wisp": 2,
-     "toad": 1,
-     "lily": 6
-    },
-    "diedTo": null,
-    "mobile": null,
-    "kills": null,
-    "time": null
-   },
-   {
-    "nickname": "Golden Acorn 31",
-    "wave": 19,
-    "tag": "5cd777ab523073ea7b6ca2d6",
-    "at": "2026-11-15T21:58:30.173Z",
-    "seed": 3782159343,
-    "density": 48,
-    "version": "0.180.0 c675dfdc demo acts",
-    "maxDew": 444,
-    "boons": {
-     "crit_bloom": 1,
-     "quick_sap": 3,
-     "deep_roots": 3,
-     "golden_dew": 1,
-     "kindred_wisps": 3,
-     "twin_seeds": 1,
-     "solar_flare": 1,
-     "summer": 1,
-     "spore_cloud": 1,
-     "solar_focus": 2,
-     "seed_bank": 1
-    },
-    "towers": {
-     "thorn": 19,
-     "puff": 11,
-     "sun": 11,
-     "wisp": 14
-    },
-    "diedTo": "crow",
-    "mobile": false,
-    "kills": 743,
-    "time": null
-   },
-   {
-    "nickname": "Clover Acorn 79",
-    "wave": 18,
-    "tag": "748ff900529801655fdb9d0c",
-    "at": "2026-11-16T16:57:28.899Z",
-    "seed": 4218514889,
-    "density": 32,
-    "version": "0.183.0 fd8f6b0c acts",
-    "maxDew": 826,
-    "boons": {
-     "ripe_spores": 2,
-     "crit_bloom": 1,
-     "deep_roots": 3,
-     "prism": 3,
-     "haunting": 1,
-     "wild_growth": 1,
-     "grove": 1,
-     "sticky_spores": 1,
-     "spore_cloud": 2,
-     "solar_flare": 1,
-     "sporestorm": 1
-    },
-    "towers": {
-     "thorn": 2,
-     "puff": 7,
-     "sun": 8,
-     "wisp": 14,
-     "toad": 3
-    },
-    "diedTo": "crow",
-    "mobile": null,
-    "kills": null,
-    "time": null
-   },
-   {
-    "nickname": "Bonny Bee 52",
-    "wave": 16,
-    "tag": "0adaf2ce1fcf8a6eb8deef1d",
-    "at": "2026-11-15T19:46:12.912Z",
-    "seed": 4072811080,
-    "density": 64,
-    "version": "0.180.0 c675dfdc demo acts",
-    "maxDew": 319,
-    "boons": {
-     "crit_bloom": 2,
-     "photosynthesis": 1,
-     "sharp_thorns": 2,
-     "overgrowth": 2,
-     "quick_sap": 1,
-     "dew_collector": 3,
-     "spore_cloud": 3,
-     "verdant_pulse": 1
-    },
-    "towers": {
-     "thorn": 22,
-     "puff": 6,
-     "sun": 2,
-     "wisp": 2,
-     "briar": 5
-    },
-    "diedTo": "midge",
-    "mobile": false,
-    "kills": 582,
-    "time": null
-   },
-   {
-    "nickname": "Bonny Finch 38",
     "wave": 15,
-    "tag": "ff86766332389b3c07b7c0a7",
-    "at": "2026-11-16T13:30:04.713Z",
-    "seed": 4266499017,
-    "density": 64,
-    "version": "0.98.0 d3595494",
-    "maxDew": 438,
+    "tag": "46fa031354ecbf2c36a7bc09",
+    "at": "2026-12-06T23:51:08.953Z",
+    "seed": 1640920714,
+    "density": 40,
+    "version": "0.287.0 f99b713c demo acts",
+    "maxDew": 452,
     "boons": {
      "kindred_wisps": 3,
-     "dew_collector": 1,
+     "crit_bloom": 3,
+     "harvest_moon": 1,
      "puffball": 1,
-     "solar_focus": 2,
-     "prism": 2,
-     "twin_seeds": 1,
-     "quick_sap": 1,
-     "spore_cloud": 2,
-     "rainbow": 1
+     "twin_seeds": 2,
+     "verdant_pulse": 1,
+     "wild_growth": 1,
+     "sharp_thorns": 2
     },
     "towers": {
-     "thorn": 10,
-     "puff": 9,
-     "sun": 10,
-     "wisp": 15
+     "thorn": 4,
+     "puff": 4,
+     "wisp": 3,
+     "briar": 2,
+     "moon": 2
     },
-    "diedTo": "spirit",
-    "mobile": null,
-    "kills": null,
-    "time": null
-   },
-   {
-    "nickname": "bast",
-    "wave": 3,
-    "tag": "de1a88666be6e616216646ca",
-    "at": "2026-11-17T18:08:51.857Z",
-    "seed": 4122140218,
-    "density": 40,
-    "version": "0.225.0 1df8ce6d demo acts",
-    "maxDew": 410,
-    "boons": {},
-    "towers": {
-     "puff": 1
-    },
-    "diedTo": "grub",
-    "mobile": null,
-    "kills": null,
-    "time": null
-   },
-   {
-    "nickname": "Cosmic Owl 67",
-    "wave": 2,
-    "tag": "3a0a9378ac0a97d0cea2de2f",
-    "at": "2026-11-16T07:16:48.894Z",
-    "seed": 3377136122,
-    "density": 64,
-    "version": "0.197.0 a7969f84 demo acts",
-    "maxDew": 129,
-    "boons": {
-     "dew_collector": 1
-    },
-    "towers": {
-     "thorn": 1
-    },
-    "diedTo": "beetle",
-    "mobile": null,
-    "kills": null,
-    "time": null
+    "diedTo": "wyrm",
+    "mobile": true,
+    "kills": 563,
+    "time": 514
    }
   ]
  }
