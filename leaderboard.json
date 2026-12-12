@@ -16,9 +16,9 @@
   "momiji": [
    {
     "nickname": "alexh",
-    "wave": 20,
+    "wave": 23,
     "tag": "46fa031354ecbf2c36a7bc09",
-    "at": "2026-12-12T12:19:54.239Z",
+    "at": "2026-12-12T12:20:53.399Z",
     "seed": 1374584860,
     "density": 40,
     "version": "0.328.0 7217bb6b demo acts hh",
@@ -27,7 +27,7 @@
      "harvest_moon": 1,
      "crit_bloom": 3,
      "heartwood": 1,
-     "wild_growth": 2,
+     "wild_growth": 3,
      "rot_bloom": 1,
      "verdant_pulse": 2,
      "quick_sap": 3,
@@ -39,16 +39,16 @@
      "spirit_lantern": 1
     },
     "towers": {
-     "sun": 6,
+     "sun": 8,
      "wisp": 3,
-     "toad": 5,
+     "toad": 6,
      "moon": 5,
-     "lily": 4
+     "lily": 5
     },
-    "diedTo": "golem",
+    "diedTo": "crow",
     "mobile": true,
-    "kills": 780,
-    "time": 837
+    "kills": 830,
+    "time": 897
    }
   ]
  }
