@@ -16,39 +16,38 @@
   "momiji": [
    {
     "nickname": "alexh",
-    "wave": 23,
+    "wave": 24,
     "tag": "46fa031354ecbf2c36a7bc09",
-    "at": "2026-12-12T12:20:53.399Z",
-    "seed": 1374584860,
+    "at": "2026-12-12T13:49:50.188Z",
+    "seed": 1102318845,
     "density": 40,
     "version": "0.328.0 7217bb6b demo acts hh",
     "maxDew": 800,
     "boons": {
-     "harvest_moon": 1,
-     "crit_bloom": 3,
-     "heartwood": 1,
+     "solar_focus": 3,
+     "deep_roots": 2,
      "wild_growth": 3,
-     "rot_bloom": 1,
-     "verdant_pulse": 2,
-     "quick_sap": 3,
-     "lingering": 1,
-     "overgrowth": 1,
-     "solar_flare": 1,
-     "summer": 1,
-     "prism": 1,
-     "spirit_lantern": 1
+     "quick_sap": 1,
+     "spore_cloud": 3,
+     "prism": 2,
+     "puffball": 2,
+     "overgrowth": 3,
+     "crit_bloom": 1,
+     "grove": 1,
+     "sticky_spores": 1,
+     "sporestorm": 1
     },
     "towers": {
-     "sun": 8,
-     "wisp": 3,
-     "toad": 6,
-     "moon": 5,
-     "lily": 5
+     "puff": 8,
+     "sun": 9,
+     "wisp": 5,
+     "briar": 4,
+     "toad": 6
     },
-    "diedTo": "crow",
+    "diedTo": "snail",
     "mobile": true,
-    "kills": 830,
-    "time": 897
+    "kills": 874,
+    "time": 858
    }
   ]
  }
