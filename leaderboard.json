@@ -1,14 +1,13 @@
 {
  "v": 1,
- "week": "2026-12-05",
+ "week": "2026-12-12",
  "last": {
-  "week": null,
+  "week": "2026-12-05",
   "gardens": {
    "momiji": {
-    "wave": 33,
+    "wave": 15,
     "names": [
-     "alexh",
-     "Schlumpfe"
+     "alexh"
     ]
    }
   }
@@ -17,34 +16,32 @@
   "momiji": [
    {
     "nickname": "alexh",
-    "wave": 15,
+    "wave": 9,
     "tag": "46fa031354ecbf2c36a7bc09",
-    "at": "2026-12-06T23:51:08.953Z",
-    "seed": 1640920714,
+    "at": "2026-12-12T01:27:27.842Z",
+    "seed": 1920817746,
     "density": 40,
-    "version": "0.287.0 f99b713c demo acts",
-    "maxDew": 452,
+    "version": "0.317.0 67f6b085 demo acts hh",
+    "maxDew": 274,
     "boons": {
-     "kindred_wisps": 3,
-     "crit_bloom": 3,
-     "harvest_moon": 1,
-     "puffball": 1,
-     "twin_seeds": 2,
-     "verdant_pulse": 1,
+     "overgrowth": 1,
+     "firefly_lanterns": 1,
+     "moonshadow": 1,
+     "deep_roots": 1,
      "wild_growth": 1,
-     "sharp_thorns": 2
+     "kindred_wisps": 1
     },
     "towers": {
-     "thorn": 4,
-     "puff": 4,
-     "wisp": 3,
-     "briar": 2,
-     "moon": 2
+     "sun": 2,
+     "wisp": 2,
+     "toad": 1,
+     "moon": 2,
+     "lily": 1
     },
-    "diedTo": "wyrm",
+    "diedTo": "snail",
     "mobile": true,
-    "kills": 563,
-    "time": 514
+    "kills": 169,
+    "time": 292
    }
   ]
  }
