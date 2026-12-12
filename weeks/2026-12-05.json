@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "week": "2026-12-05",
+ "last": {
+  "week": null,
+  "gardens": {
+   "momiji": {
+    "wave": 33,
+    "names": [
+     "alexh",
+     "Schlumpfe"
+    ]
+   }
+  }
+ },
+ "gardens": {
+  "momiji": [
+   {
+    "nickname": "alexh",
+    "wave": 15,
+    "tag": "46fa031354ecbf2c36a7bc09",
+    "at": "2026-12-06T23:51:08.953Z",
+    "seed": 1640920714,
+    "density": 40,
+    "version": "0.287.0 f99b713c demo acts",
+    "maxDew": 452,
+    "boons": {
+     "kindred_wisps": 3,
+     "crit_bloom": 3,
+     "harvest_moon": 1,
+     "puffball": 1,
+     "twin_seeds": 2,
+     "verdant_pulse": 1,
+     "wild_growth": 1,
+     "sharp_thorns": 2
+    },
+    "towers": {
+     "thorn": 4,
+     "puff": 4,
+     "wisp": 3,
+     "briar": 2,
+     "moon": 2
+    },
+    "diedTo": "wyrm",
+    "mobile": true,
+    "kills": 563,
+    "time": 514
+   }
+  ]
+ }
+}
