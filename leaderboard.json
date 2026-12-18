@@ -13,6 +13,34 @@
   }
  },
  "gardens": {
-  "momiji": []
+  "momiji": [
+   {
+    "nickname": "alexh",
+    "wave": 9,
+    "tag": "46fa031354ecbf2c36a7bc09",
+    "at": "2026-12-18T20:45:24.319Z",
+    "seed": 2318125359,
+    "density": 40,
+    "version": "0.340.0 f902e16e demo acts hh",
+    "maxDew": 441,
+    "boons": {
+     "golden_dew": 1,
+     "kindred_wisps": 3,
+     "dew_collector": 2,
+     "verdant_pulse": 1
+    },
+    "towers": {
+     "puff": 3,
+     "sun": 3,
+     "wisp": 2,
+     "briar": 2,
+     "lily": 1
+    },
+    "diedTo": "grub",
+    "mobile": true,
+    "kills": 203,
+    "time": 315
+   }
+  ]
  }
 }
