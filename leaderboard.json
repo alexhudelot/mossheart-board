@@ -16,30 +16,37 @@
   "momiji": [
    {
     "nickname": "alexh",
-    "wave": 9,
+    "wave": 20,
     "tag": "46fa031354ecbf2c36a7bc09",
-    "at": "2026-12-18T20:45:24.319Z",
-    "seed": 2318125359,
+    "at": "2026-12-18T21:03:51.281Z",
+    "seed": 2304551568,
     "density": 40,
     "version": "0.340.0 f902e16e demo acts hh",
-    "maxDew": 441,
+    "maxDew": 695,
     "boons": {
-     "golden_dew": 1,
-     "kindred_wisps": 3,
+     "spirit_lantern": 3,
      "dew_collector": 2,
-     "verdant_pulse": 1
+     "quick_sap": 3,
+     "wild_growth": 1,
+     "crit_bloom": 2,
+     "spore_cloud": 1,
+     "spring_rain": 2,
+     "puffball": 2,
+     "lingering": 1,
+     "overgrowth": 1,
+     "solar_focus": 1
     },
     "towers": {
-     "puff": 3,
-     "sun": 3,
-     "wisp": 2,
-     "briar": 2,
-     "lily": 1
+     "puff": 6,
+     "sun": 6,
+     "wisp": 3,
+     "briar": 1,
+     "lily": 3
     },
-    "diedTo": "grub",
+    "diedTo": "rimehorn",
     "mobile": true,
-    "kills": 203,
-    "time": 315
+    "kills": 701,
+    "time": 798
    }
   ]
  }
