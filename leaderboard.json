@@ -1,56 +1,81 @@
 {
  "v": 1,
- "week": "2026-12-12",
+ "week": "2026-12-21",
  "last": {
-  "week": "2026-12-05",
+  "week": "2026-12-12",
   "gardens": {
    "momiji": {
-    "wave": 15,
+    "wave": 25,
     "names": [
      "alexh"
     ]
    }
   }
  },
+ "past": [
+  {
+   "week": "2026-12-12",
+   "gardens": {
+    "momiji": {
+     "wave": 25,
+     "names": [
+      "alexh"
+     ]
+    }
+   }
+  },
+  {
+   "week": "2026-12-05",
+   "gardens": {
+    "momiji": {
+     "wave": 15,
+     "names": [
+      "alexh"
+     ]
+    }
+   }
+  }
+ ],
  "gardens": {
   "momiji": [
    {
     "nickname": "alexh",
-    "wave": 25,
+    "wave": 20,
     "tag": "46fa031354ecbf2c36a7bc09",
-    "at": "2026-12-18T22:30:01.970Z",
-    "seed": 2342716086,
+    "at": "2026-12-23T23:10:08.838Z",
+    "seed": 2996512088,
     "density": 40,
-    "version": "0.340.0 f902e16e demo acts hh",
-    "maxDew": 800,
+    "version": "0.345.0 b6c7cd00 demo acts hh",
+    "maxDew": 660,
     "boons": {
-     "dew_collector": 3,
-     "quick_sap": 3,
-     "haunting": 1,
-     "puffball": 2,
-     "crit_bloom": 1,
-     "prism": 1,
+     "spring_rain": 3,
+     "bramble_hedge": 2,
+     "ember_seeds": 2,
+     "photosynthesis": 1,
+     "puffball": 1,
+     "harvest_moon": 1,
+     "heartwood": 1,
+     "spore_cloud": 2,
      "verdant_pulse": 1,
-     "firefly_lanterns": 3,
-     "deep_roots": 3,
-     "wild_growth": 2,
-     "grove": 1,
-     "starswarm": 1,
-     "solar_flare": 1,
-     "summer": 1
+     "sticky_spores": 1,
+     "wildfire": 1,
+     "moon_tide": 1,
+     "wild_growth": 1,
+     "crit_bloom": 1,
+     "sporestorm": 1
     },
     "towers": {
-     "thorn": 6,
-     "puff": 11,
-     "sun": 7,
-     "wisp": 5,
-     "toad": 6,
-     "moon": 4
+     "thorn": 5,
+     "puff": 13,
+     "sun": 10,
+     "wisp": 4,
+     "toad": 4,
+     "moon": 11
     },
-    "diedTo": "hollow",
+    "diedTo": "mole",
     "mobile": true,
-    "kills": 1508,
-    "time": 861
+    "kills": 810,
+    "time": 1067
    }
   ]
  }
